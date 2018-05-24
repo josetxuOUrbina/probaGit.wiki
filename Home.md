@@ -18,6 +18,8 @@ Ongi etorrira probaGit-ra!
 ***
 # _Irudia jartzea:_
 
+![aupa Athletic](https://github.com/josetxuOUrbina/probaGit/blob/master/README-figs/athletik.png)
+
 ## _Irudia jartzea:_
  
 ### _Irudia jartzea:_
