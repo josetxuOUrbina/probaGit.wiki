@@ -1,0 +1,23 @@
+### AGURRA
+
+Ongi etorrira probaGit-ra!
+
+
+### DESKRIBAPENA
+
+:v: **probaGit** GitHub-funtzionamenduaren lehen proba da 
+
+- access control
+- bug tracking
+- wiki
+- Gist
+  - for hosting code snippets
+- Slide hosting service
+- ...
+
+***
+# _Irudia jartzea:_
+
+## _Irudia jartzea:_
+ 
+### _Irudia jartzea:_
