@@ -5,7 +5,9 @@ Ongi etorrira probaGit-ra!
 
 ### DESKRIBAPENA
 
-:v: **probaGit** GitHub-funtzionamenduaren lehen proba da 
+:v: **probaGit:** GitHub-funtzionamenduaren lehen proba da.
+
+Prueba de funcionamiento de GitHub 
 
 - access control
 - bug tracking
